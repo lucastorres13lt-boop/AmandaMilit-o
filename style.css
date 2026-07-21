@@ -400,7 +400,9 @@ h1, h2, h3, h4, h5 {
     .diff-items { grid-template-columns: 1fr; }
     .values-grid { grid-template-columns: 1fr; }
     
-    .about-images { height: 300px; }
+    .about-images { height: 120vw; min-height: 400px; margin-bottom: 60px; }
+    .img-1 { width: 65%; }
+    .img-2 { width: 60%; }
     .experience-badge { bottom: 10px; left: 10px; padding: 10px 15px; font-size: 12px; }
     .gallery.single-image .gallery-img { height: 250px; }
     
